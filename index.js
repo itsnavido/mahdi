@@ -43,4 +43,7 @@ client.on("channelCreate", async (channel) => {
   }
 });
 
-client.login(process.env.DISCORD_TOKEN); // Uses token from .env
+client.login(process.env.DISCORD_TOKEN).catch((error) => {
+  console.error("❌ Login failed:", error)});
+; // Replace with your actual bot token; // Uses token from .env
+
