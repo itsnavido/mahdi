@@ -1,3 +1,4 @@
+require('dotenv').config(); // Load .env variables
 
 const { Client, GatewayIntentBits, Partials, ChannelType } = require("discord.js");
 
@@ -42,4 +43,4 @@ client.on("channelCreate", async (channel) => {
   }
 });
 
-client.login("MTQxNzc5NDMyOTc1MzI5Mjg3Mw.GSNoY9.V59F-14PSPTzJ25O4LfqtJ1uMQvGB2bI0CxmIs"); // Replace with your actual bot token
+client.login(process.env.DISCORD_TOKEN); // Uses token from .env
